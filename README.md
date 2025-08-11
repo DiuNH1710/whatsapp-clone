@@ -22,8 +22,6 @@ A **real-time chat application** similar to WhatsApp, built with modern web tech
 - **Authentication:** Firebase
 - **UI Frameworks:** Tailwind CSS
 
-\* Optional/extendable
-
 ---
 
 ## ⚙️ Getting Started
