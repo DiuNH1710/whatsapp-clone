@@ -16,10 +16,11 @@ A **real-time chat application** similar to WhatsApp, built with modern web tech
 
 ## 🛠️ Technologies Used
 
-| Frontend | Backend            | Database   | Authentication |
-| -------- | ------------------ | ---------- | -------------- |
-| Next.js  | Node.js, Socket.IO | PostgreSQL | Firebase       |
-|          | Prisma             | MongoDB\*  |                |
+- **Frontend:** Next.js, React.js, Tailwind CSS
+- **Backend:** Node.js, Express, Socket.IO, Prisma
+- **Database:** PostgreSQL (primary), MongoDB
+- **Authentication:** Firebase
+- **UI Frameworks:** Tailwind CSS
 
 \* Optional/extendable
 
